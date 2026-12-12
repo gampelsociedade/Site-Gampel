@@ -1,14 +1,14 @@
 /* =========================================================
-   GAMPEL — configurações compartilhadas pelos 3 modelos
-   Altere SÓ AQUI os seus contatos: todas as páginas usam.
+   GAMPEL — configurações do site
+   Altere SÓ AQUI os seus contatos: a página usa daqui.
    ========================================================= */
 const GAMPEL = {
   // WhatsApp: só números, com 55 + DDD + número. Ex.: '5511987654321'
   whatsapp: '5511950442052',
   // Instagram: só o usuário, sem @. Deixe '' para esconder os links.
-  instagram: '',
+  instagram: 'gampel.oficial',
   // E-mail de contato. Deixe '' para esconder.
-  email: '',
+  email: 'gampelsociedade@gmail.com',
   // Mensagem padrão que já chega escrita no WhatsApp
   mensagemPadrao: 'Olá, Gampel! Vim pelo site e quero saber mais sobre as soluções para o meu negócio.',
 };
