@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/estilo.css?v=6">
+  <link rel="stylesheet" href="assets/css/estilo.css?v=8">
 </head>
 <body>
   <!-- Ícones -->
@@ -61,7 +61,7 @@
       <nav class="nav" id="menu" data-menu aria-label="Principal">
         <a href="#para-quem">Para quem</a>
         <a href="#servicos">Serviços</a>
-        <a href="#planos">Planos</a>
+        <a href="#pacotes">Pacotes</a>
         <a href="#teste-gratis">Teste grátis</a>
         <a href="#duvidas">Dúvidas</a>
         <a class="btn btn-primary" data-whatsapp href="#contato">
@@ -86,7 +86,7 @@
             <a class="btn btn-primary" data-whatsapp href="#contato">
               <svg class="icon"><use href="#i-whats"/></svg> Quero falar no WhatsApp
             </a>
-            <a class="btn btn-ghost" href="#planos">Ver planos</a>
+            <a class="btn btn-ghost" href="#pacotes">Ver pacotes</a>
           </div>
           <a class="hero-teste" href="#teste-gratis"><svg class="icon"><use href="#i-presente"/></svg><span><strong>Teste grátis:</strong> experimente o nosso trabalho antes de contratar.</span></a>
           <div class="hero-mini">
@@ -248,72 +248,308 @@
       </div>
     </section>
 
-    <!-- PLANOS -->
-    <section id="planos" class="planos-sec">
+    <!-- PACOTES -->
+    <section id="pacotes" class="planos-sec">
       <div class="container">
         <div class="cabeca reveal">
-          <span class="tag">Planos mensais</span>
-          <h2>Instagram ativo todo mês</h2>
-          <p>Escolha o ritmo ideal para o seu negócio. Para saber os valores, fale com a gente pelo WhatsApp.</p>
+          <span class="tag">Pacotes</span>
+          <h2>Escolha o pacote certo para o seu negócio</h2>
+          <p>Veja o que está incluso em cada serviço. Para saber os valores, peça um orçamento pelo WhatsApp: é rápido e sem compromisso.</p>
         </div>
-        <div class="planos">
-          <article class="plano reveal">
-            <span class="etiqueta">Entrada</span>
-            <div>
-              <span class="pacote">Pacote 01</span>
-              <h3>Presença Digital</h3>
-            </div>
-            <p class="para">Para empresas que querem manter o Instagram ativo.</p>
-            <ul class="itens">
-              <li><svg class="icon"><use href="#i-check"/></svg> 4 publicações no feed por mês</li>
-              <li><svg class="icon"><use href="#i-check"/></svg> 8 stories por mês</li>
-              <li><svg class="icon"><use href="#i-check"/></svg> Criação de artes e legendas</li>
-              <li><svg class="icon"><use href="#i-check"/></svg> Agendamento das publicações</li>
-              <li><svg class="icon"><use href="#i-check"/></svg> Organização do calendário de conteúdo</li>
-            </ul>
-            <a class="btn btn-ghost" data-whatsapp="Olá, Gampel! Tenho interesse no Pacote 01 — Presença Digital." href="#contato">Quero o Presença Digital</a>
-          </article>
+        <div class="reveal" data-abas>
+          <div class="abas" role="tablist" aria-label="Serviços" hidden>
+            <button class="aba" type="button" role="tab" id="aba-marketing" aria-controls="painel-marketing" aria-selected="true"><svg class="icon"><use href="#i-instagram"/></svg>Publicações e marketing</button>
+            <button class="aba" type="button" role="tab" id="aba-cardapio" aria-controls="painel-cardapio" aria-selected="false"><svg class="icon"><use href="#i-cardapio"/></svg>Cardápio online</button>
+            <button class="aba" type="button" role="tab" id="aba-google" aria-controls="painel-google" aria-selected="false"><svg class="icon"><use href="#i-pin"/></svg>Google Meu Negócio</button>
+            <button class="aba" type="button" role="tab" id="aba-sites" aria-controls="painel-sites" aria-selected="false"><svg class="icon"><use href="#i-site"/></svg>Sites</button>
+            <button class="aba" type="button" role="tab" id="aba-brindes" aria-controls="painel-brindes" aria-selected="false"><svg class="icon"><use href="#i-presente"/></svg>Produtos personalizados</button>
+          </div>
 
-          <article class="plano destaque reveal">
-            <span class="etiqueta">Recomendado</span>
-            <div>
-              <span class="pacote">Pacote 02</span>
-              <h3>Engajamento</h3>
+          <div class="painel" role="tabpanel" id="painel-marketing" aria-labelledby="aba-marketing">
+            <div class="painel-topo">
+              <h3 class="painel-titulo">Publicações e marketing</h3>
+              <span class="tipo">Planos mensais</span>
+              <p>Conteúdo e gestão do Instagram todo mês, no ritmo do seu negócio.</p>
             </div>
-            <p class="para">Para empresas que desejam aumentar a interação com o público.</p>
-            <ul class="itens">
-              <li><svg class="icon"><use href="#i-check"/></svg> 8 publicações no feed por mês</li>
-              <li><svg class="icon"><use href="#i-check"/></svg> 12 stories por mês</li>
-              <li><svg class="icon"><use href="#i-check"/></svg> Criação de artes e legendas</li>
-              <li><svg class="icon"><use href="#i-check"/></svg> Administração das publicações</li>
-              <li><svg class="icon"><use href="#i-check"/></svg> Monitoramento básico de comentários</li>
-              <li><svg class="icon"><use href="#i-check"/></svg> Configuração de automação de respostas a comentários</li>
-              <li><svg class="icon"><use href="#i-check"/></svg> Planejamento mensal de conteúdo</li>
-            </ul>
-            <a class="btn btn-primary" data-whatsapp="Olá, Gampel! Tenho interesse no Pacote 02 — Engajamento." href="#contato">Quero o Engajamento</a>
-          </article>
+            <div class="planos">
+              <article class="plano">
+                <div>
+                  <span class="pacote">Pacote 01</span>
+                  <h4>Inicial</h4>
+                </div>
+                <p class="para">Para quem está começando nas redes sociais.</p>
+                <ul class="itens">
+                  <li><svg class="icon"><use href="#i-check"/></svg> 4 publicações no feed por mês</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> 8 stories por mês</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Criação de arte e legenda</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Agendamento das publicações</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Relatório mensal básico</li>
+                </ul>
+                <a class="btn btn-ghost" data-whatsapp="Olá, Gampel! Quero um orçamento do pacote Inicial de Publicações e marketing." href="#contato">Pedir orçamento</a>
+              </article>
+              <article class="plano destaque">
+              <span class="etiqueta">Recomendado</span>
+                <div>
+                  <span class="pacote">Pacote 02</span>
+                  <h4>Engajamento</h4>
+                </div>
+                <p class="para">Ideal para aumentar a interação com o público.</p>
+                <ul class="itens">
+                  <li><svg class="icon"><use href="#i-check"/></svg> 8 publicações no feed por mês</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> 12 stories por mês</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Criação de arte e legenda</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Administração das publicações</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Monitoramento básico de comentários</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Configuração de resposta automática</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Planejamento mensal de conteúdo</li>
+                </ul>
+                <a class="btn btn-primary" data-whatsapp="Olá, Gampel! Quero um orçamento do pacote Engajamento de Publicações e marketing." href="#contato">Pedir orçamento</a>
+              </article>
+              <article class="plano">
+                <div>
+                  <span class="pacote">Pacote 03</span>
+                  <h4>Premium</h4>
+                </div>
+                <p class="para">Estratégia completa para crescimento acelerado.</p>
+                <ul class="itens">
+                  <li><svg class="icon"><use href="#i-check"/></svg> 12 publicações no feed por mês</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> 20 stories por mês</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Criação de arte e legenda premium</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Administração completa das publicações</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Monitoramento avançado de comentários</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Resposta ativa a comentários</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Planejamento estratégico mensal</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Reels e vídeos curtos (2 por mês)</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Análise de métricas e otimização</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Suporte prioritário via WhatsApp</li>
+                </ul>
+                <a class="btn btn-ghost" data-whatsapp="Olá, Gampel! Quero um orçamento do pacote Premium de Publicações e marketing." href="#contato">Pedir orçamento</a>
+              </article>
+            </div>
+          </div>
 
-          <article class="plano reveal">
-            <span class="etiqueta">Completo</span>
-            <div>
-              <span class="pacote">Pacote 03</span>
-              <h3>Presença Premium</h3>
+          <div class="painel" role="tabpanel" id="painel-cardapio" aria-labelledby="aba-cardapio">
+            <div class="painel-topo">
+              <h3 class="painel-titulo">Cardápio online</h3>
+              <span class="tipo">Planos mensais</span>
+              <p>Cardápio digital com QR Code para lanchonetes, pizzarias, docerias e restaurantes.</p>
             </div>
-            <p class="para">Para empresas que querem uma presença mais profissional e constante.</p>
-            <ul class="itens">
-              <li><svg class="icon"><use href="#i-check"/></svg> 12 publicações no feed por mês</li>
-              <li><svg class="icon"><use href="#i-check"/></svg> 20 stories por mês</li>
-              <li><svg class="icon"><use href="#i-check"/></svg> Criação de artes, legendas e conteúdos</li>
-              <li><svg class="icon"><use href="#i-check"/></svg> Administração da conta</li>
-              <li><svg class="icon"><use href="#i-check"/></svg> Monitoramento de comentários</li>
-              <li><svg class="icon"><use href="#i-check"/></svg> Automação de respostas a comentários</li>
-              <li><svg class="icon"><use href="#i-check"/></svg> Planejamento estratégico mensal</li>
-              <li><svg class="icon"><use href="#i-check"/></svg> Relatório mensal de desempenho</li>
-            </ul>
-            <a class="btn btn-ghost" data-whatsapp="Olá, Gampel! Tenho interesse no Pacote 03 — Presença Premium." href="#contato">Quero o Premium</a>
-          </article>
+            <div class="planos">
+              <article class="plano">
+                <div>
+                  <span class="pacote">Pacote 01</span>
+                  <h4>Básico</h4>
+                </div>
+                <p class="para">Cardápio digital simples e funcional.</p>
+                <ul class="itens">
+                  <li><svg class="icon"><use href="#i-check"/></svg> Cardápio digital que funciona no celular e no computador</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> QR Code personalizado</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Até 30 itens no cardápio</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Organização por categorias</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> 1 atualização por mês</li>
+                </ul>
+                <a class="btn btn-ghost" data-whatsapp="Olá, Gampel! Quero um orçamento do pacote Básico de Cardápio online." href="#contato">Pedir orçamento</a>
+              </article>
+              <article class="plano destaque">
+              <span class="etiqueta">Recomendado</span>
+                <div>
+                  <span class="pacote">Pacote 02</span>
+                  <h4>Completo</h4>
+                </div>
+                <p class="para">Cardápio com fotos e mais recursos.</p>
+                <ul class="itens">
+                  <li><svg class="icon"><use href="#i-check"/></svg> Cardápio digital que funciona no celular e no computador</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> QR Code personalizado</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Até 80 itens no cardápio</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Fotos dos produtos</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Organização por categorias e seções</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Destaque para itens em promoção</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Atualizações semanais (4 por mês)</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Link para compartilhar nas redes sociais</li>
+                </ul>
+                <a class="btn btn-primary" data-whatsapp="Olá, Gampel! Quero um orçamento do pacote Completo de Cardápio online." href="#contato">Pedir orçamento</a>
+              </article>
+              <article class="plano">
+                <div>
+                  <span class="pacote">Pacote 03</span>
+                  <h4>Premium</h4>
+                </div>
+                <p class="para">Sistema completo com pedidos on-line.</p>
+                <ul class="itens">
+                  <li><svg class="icon"><use href="#i-check"/></svg> Cardápio digital premium</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> QR Code personalizado com a sua logo</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Itens ilimitados no cardápio</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Fotos em alta resolução</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Sistema de pedidos on-line</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Integração com WhatsApp</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Controle de estoque básico</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Atualizações diárias, quando necessário</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Relatório dos itens mais pedidos</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Suporte prioritário via WhatsApp</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Domínio personalizado (opcional)</li>
+                </ul>
+                <a class="btn btn-ghost" data-whatsapp="Olá, Gampel! Quero um orçamento do pacote Premium de Cardápio online." href="#contato">Pedir orçamento</a>
+              </article>
+            </div>
+          </div>
+
+          <div class="painel" role="tabpanel" id="painel-google" aria-labelledby="aba-google">
+            <div class="painel-topo">
+              <h3 class="painel-titulo">Google Meu Negócio</h3>
+              <span class="tipo">Implementação + manutenção mensal</span>
+              <p>Sua empresa encontrada no Google e no Maps, com informações certas e boa reputação.</p>
+            </div>
+            <div class="planos dois">
+              <article class="plano">
+                <div>
+                  <span class="pacote">Etapa 1</span>
+                  <h4>Implementação</h4>
+                </div>
+                <p class="para">Deixamos o seu perfil completo e profissional.</p>
+                <ul class="itens">
+                  <li><svg class="icon"><use href="#i-check"/></svg> Padronização do perfil</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Organização de categorias, serviços e produtos</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Exibição do site e dos produtos no perfil</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Fotos e descrição da empresa</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Horário, serviços e contato atualizados</li>
+                </ul>
+                <a class="btn btn-primary" data-whatsapp="Olá, Gampel! Quero um orçamento da implementação do Google Meu Negócio." href="#contato">Pedir orçamento</a>
+              </article>
+              <article class="plano">
+                <div>
+                  <span class="pacote">Etapa 2</span>
+                  <h4>Manutenção</h4>
+                </div>
+                <p class="para">Mantemos o perfil ativo todo mês.</p>
+                <ul class="itens">
+                  <li><svg class="icon"><use href="#i-check"/></svg> Publicação de fotos (até 4 posts por mês)</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Resposta a comentários</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Acompanhamento das avaliações</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Relatório mensal com as palavras-chave buscadas</li>
+                </ul>
+                <a class="btn btn-ghost" data-whatsapp="Olá, Gampel! Quero um orçamento da manutenção do Google Meu Negócio." href="#contato">Pedir orçamento</a>
+              </article>
+            </div>
+          </div>
+
+          <div class="painel" role="tabpanel" id="painel-sites" aria-labelledby="aba-sites">
+            <div class="painel-topo">
+              <h3 class="painel-titulo">Sites</h3>
+              <span class="tipo">Projeto com pagamento único</span>
+              <p>Um site profissional para apresentar a sua empresa e levar clientes direto para o WhatsApp.</p>
+            </div>
+            <div class="planos">
+              <article class="plano">
+                <div>
+                  <span class="pacote">Site</span>
+                  <h4>Essencial</h4>
+                </div>
+                <p class="para">Uma página com o essencial da sua empresa.</p>
+                <ul class="itens">
+                  <li><svg class="icon"><use href="#i-check"/></svg> Site de página única</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Apresentação da empresa</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Informações de contato</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Botão de WhatsApp</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Adaptação para celular (opcional)</li>
+                </ul>
+                <a class="btn btn-ghost" data-whatsapp="Olá, Gampel! Quero um orçamento do pacote Essencial de Sites." href="#contato">Pedir orçamento</a>
+              </article>
+              <article class="plano destaque">
+              <span class="etiqueta">Recomendado</span>
+                <div>
+                  <span class="pacote">Site</span>
+                  <h4>Profissional</h4>
+                </div>
+                <p class="para">Mais páginas para mostrar o seu trabalho.</p>
+                <ul class="itens">
+                  <li><svg class="icon"><use href="#i-check"/></svg> Até 4 páginas</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Apresentação da empresa</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Página de serviços</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Galeria de imagens</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Formulário de contato</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> WhatsApp com mensagem pronta</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Design personalizado</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Adaptado para celular</li>
+                </ul>
+                <a class="btn btn-primary" data-whatsapp="Olá, Gampel! Quero um orçamento do pacote Profissional de Sites." href="#contato">Pedir orçamento</a>
+              </article>
+              <article class="plano">
+                <div>
+                  <span class="pacote">Site</span>
+                  <h4>Premium</h4>
+                </div>
+                <p class="para">Um site completo, com design mais elaborado.</p>
+                <ul class="itens">
+                  <li><svg class="icon"><use href="#i-check"/></svg> Até 8 páginas</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Design mais elaborado</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Galeria de fotos e projetos</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Animações e elementos visuais</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Integração com redes sociais</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Formulário de contato</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> SEO básico, para aparecer melhor no Google</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Integração com WhatsApp</li>
+                </ul>
+                <a class="btn btn-ghost" data-whatsapp="Olá, Gampel! Quero um orçamento do pacote Premium de Sites." href="#contato">Pedir orçamento</a>
+              </article>
+            </div>
+            <p class="painel-nota">Domínio e hospedagem são contratados à parte. Páginas ou animações extras e manutenção mensal do site sob consulta.</p>
+          </div>
+
+          <div class="painel" role="tabpanel" id="painel-brindes" aria-labelledby="aba-brindes">
+            <div class="painel-topo">
+              <h3 class="painel-titulo">Produtos personalizados</h3>
+              <span class="tipo">Projeto com pagamento único</span>
+              <p>Artes para canecas, camisetas e brindes com a identidade da sua marca.</p>
+            </div>
+            <div class="planos">
+              <article class="plano">
+                <div>
+                  <span class="pacote">Pacote</span>
+                  <h4>Básico</h4>
+                </div>
+                <p class="para">Para personalizar um produto.</p>
+                <ul class="itens">
+                  <li><svg class="icon"><use href="#i-check"/></svg> Criação de arte simples</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Aplicação do logotipo</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Personalização de 1 modelo</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> 1 alteração inclusa</li>
+                </ul>
+                <a class="btn btn-ghost" data-whatsapp="Olá, Gampel! Quero um orçamento do pacote Básico de Produtos personalizados." href="#contato">Pedir orçamento</a>
+              </article>
+              <article class="plano destaque">
+              <span class="etiqueta">Recomendado</span>
+                <div>
+                  <span class="pacote">Pacote</span>
+                  <h4>Profissional</h4>
+                </div>
+                <p class="para">Para uma linha pequena de produtos.</p>
+                <ul class="itens">
+                  <li><svg class="icon"><use href="#i-check"/></svg> Criação de arte personalizada</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Personalização de até 3 modelos de produtos</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Identidade visual aplicada</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> 2 alterações inclusas em cada produto</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Arquivos prontos para produção</li>
+                </ul>
+                <a class="btn btn-primary" data-whatsapp="Olá, Gampel! Quero um orçamento do pacote Profissional de Produtos personalizados." href="#contato">Pedir orçamento</a>
+              </article>
+              <article class="plano">
+                <div>
+                  <span class="pacote">Pacote</span>
+                  <h4>Premium</h4>
+                </div>
+                <p class="para">Para criar uma identidade completa de brindes.</p>
+                <ul class="itens">
+                  <li><svg class="icon"><use href="#i-check"/></svg> Desenvolvimento de identidade visual para brindes</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Até 6 modelos de produtos</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Artes exclusivas</li>
+                  <li><svg class="icon"><use href="#i-check"/></svg> Até 3 alterações em cada produto</li>
+                </ul>
+                <a class="btn btn-ghost" data-whatsapp="Olá, Gampel! Quero um orçamento do pacote Premium de Produtos personalizados." href="#contato">Pedir orçamento</a>
+              </article>
+            </div>
+          </div>
         </div>
-        <p class="planos-nota reveal">Precisa só de um serviço específico? Todos podem ser contratados separadamente. <a data-whatsapp="Olá, Gampel! Quero um orçamento de um serviço avulso." href="#contato">Peça um orçamento</a>.</p>
+        <p class="planos-nota reveal">Precisa só de um serviço específico ou de algo que não está aqui? <a data-whatsapp="Olá, Gampel! Quero um orçamento de um serviço específico." href="#contato">Peça um orçamento</a>.</p>
       </div>
     </section>
 
@@ -360,8 +596,8 @@
             <p>Não. A gente cuida de toda a parte técnica e explica tudo de um jeito simples. Você só precisa conhecer bem o seu negócio — o resto é com a gente.</p>
           </details>
           <details>
-            <summary>Posso contratar só um serviço, sem plano? <svg class="icon"><use href="#i-mais"/></svg></summary>
-            <p>Pode, sim. Todos os serviços podem ser contratados separadamente. Os planos são para quem quer manter o Instagram sempre ativo com um valor fixo por mês.</p>
+            <summary>Posso contratar só um serviço, sem pacote? <svg class="icon"><use href="#i-mais"/></svg></summary>
+            <p>Pode, sim. Todos os serviços podem ser contratados separadamente. Os pacotes mensais são para quem quer acompanhamento contínuo, como o Instagram sempre ativo ou o cardápio sempre atualizado.</p>
           </details>
           <details>
             <summary>A Gampel atende o meu tipo de negócio? <svg class="icon"><use href="#i-mais"/></svg></summary>
@@ -424,6 +660,6 @@
     </a>
   </div>
 
-  <script src="assets/js/gampel.js?v=7"></script>
+  <script src="assets/js/gampel.js?v=8"></script>
 </body>
 </html>

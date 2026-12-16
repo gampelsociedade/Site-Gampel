@@ -57,6 +57,35 @@ const GAMPEL = {
     document.addEventListener('keydown', (e) => e.key === 'Escape' && set(false));
   }
 
+  // Abas [data-abas]: mostra um painel por vez (sem JS, todos aparecem)
+  document.querySelectorAll('[data-abas]').forEach((grupo) => {
+    const lista = grupo.querySelector('[role="tablist"]');
+    const abas = [...grupo.querySelectorAll('[role="tab"]')];
+    if (!lista || !abas.length) return;
+    const mostrar = (aba, foco) => {
+      abas.forEach((a) => {
+        const ativa = a === aba;
+        a.setAttribute('aria-selected', String(ativa));
+        a.tabIndex = ativa ? 0 : -1;
+        const painel = document.getElementById(a.getAttribute('aria-controls'));
+        if (painel) painel.hidden = !ativa;
+      });
+      if (foco) aba.focus();
+      aba.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    };
+    abas.forEach((a, i) => {
+      a.addEventListener('click', () => mostrar(a));
+      a.addEventListener('keydown', (e) => {
+        const passo = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+        if (passo) { e.preventDefault(); mostrar(abas[(i + passo + abas.length) % abas.length], true); }
+        if (e.key === 'Home') { e.preventDefault(); mostrar(abas[0], true); }
+        if (e.key === 'End') { e.preventDefault(); mostrar(abas[abas.length - 1], true); }
+      });
+    });
+    lista.hidden = false;
+    abas.forEach((a) => { const p = document.getElementById(a.getAttribute('aria-controls')); if (p) p.hidden = a.getAttribute('aria-selected') !== 'true'; a.tabIndex = a.getAttribute('aria-selected') === 'true' ? 0 : -1; });
+  });
+
   // Animação de entrada ao rolar (respeita "reduzir movimento")
   const items = document.querySelectorAll('.reveal');
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
